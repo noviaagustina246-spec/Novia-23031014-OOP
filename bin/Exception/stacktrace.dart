@@ -1,13 +1,13 @@
-void main(){
-  try{
-    //Validation.validate('irfan', 'salah');
- // } on ValidationException catch (exception, stackTrace){
+void main() {
+  try {
+    //Validation.validate('novia', 'salah');
+    // } on ValidationException catch (exception, stackTrace){
     //print('Error : ${exception.message}');
     //print('Stack Trace : ${stackTrace.toString()}');
-  } catch (exception, stackTrace){
+  } catch (exception, stackTrace) {
     print('Error : ${exception.toString()}');
     print('Stack Trace : ${stackTrace.toString}');
-  } finally{
+  } finally {
     print('Program Selesai');
   }
 }

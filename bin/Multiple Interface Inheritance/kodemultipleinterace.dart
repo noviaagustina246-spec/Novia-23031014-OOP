@@ -1,16 +1,16 @@
-abstract class Ular {
+abstract class Biawak {
   void berbisa();
 }
 
-abstract class UlarCobra {
-  String getCobra();
+abstract class BiawakUhuy {
+  String getUhuy();
 }
 
-class Cobra implements Ular, UlarCobra {
-  String name = 'Cobra';
+class Uhuy implements Biawak, BiawakUhuy {
+  String name = 'Uhuy';
   void berbisa() {
-    print('Ular $name sangat berbisa!');
+    print('Biawak $name sangat berbisa!');
   }
 
-  String getCobra() => 'Cobra';
+  String getUhuy() => 'Biawak';
 }

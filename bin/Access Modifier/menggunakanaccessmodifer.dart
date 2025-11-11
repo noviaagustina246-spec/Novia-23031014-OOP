@@ -1,7 +1,8 @@
 import 'data/product.dart';
-void main(){
+
+void main() {
   var product = Product();
   product.id = '1';
-  product.name = 'Apple';
+  product.name = 'Android';
   //product._quantity = 100; //error
 }

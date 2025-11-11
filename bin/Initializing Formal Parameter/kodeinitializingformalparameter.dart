@@ -1,9 +1,7 @@
-class Person{
-  
-  String name = "Irfan";
+class Person {
+  String name = "Novia";
   String? address;
-  final  String country = "Banjarmasin";
+  final String country = "Amuntai";
 
-  Person(this.name, this.address){
-  }
+  Person(this.name, this.address) {}
 }

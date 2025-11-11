@@ -1,9 +1,9 @@
-class Aplication{
-  static final String author = 'Irfan Hadi';
-  static final String name = 'Tuhan, Aku dan Tebing';
+class Aplication {
+  static final String author = 'Novia Agustina';
+  static final String name = 'Allah, Begitu Indah Ciptaan-Nya';
 }
 
-void main(){
+void main() {
   print(Aplication.name);
   print(Aplication.author);
 }

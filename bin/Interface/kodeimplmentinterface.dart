@@ -4,14 +4,15 @@ class Ular {
     return 0;
   }
 }
-class Cobra implements Ular {
-  String name = 'Cobra';
+
+class Cobra implements Biawak {
+  String name = 'Uhuy';
 
   void berbisa() {
-    print('Ular Cobra');
-    }
+    print('Biawak Uhuy');
+  }
 
-    int getTire(){
-      return 4;
-    }
+  int getTire() {
+    return 4;
+  }
 }

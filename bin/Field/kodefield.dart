@@ -1,5 +1,5 @@
 class person {
-  String name ="irfan";
+  String name = "novia";
   String? address;
-  final String country = "Bnjarmasin";
+  final String country = "Indonesia";
 }

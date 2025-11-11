@@ -1,6 +1,5 @@
-void main(){
-
-  var list = ['irfan', 'ivenk', 'lanluo'];
+void main() {
+  var list = ['novia', 'via', 'novi'];
 
   print(list[10]);
 }

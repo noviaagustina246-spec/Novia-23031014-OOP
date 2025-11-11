@@ -1,8 +1,8 @@
 typedef Filter = Function(String);
-void sayHello(String name, Filter filter){
+void sayHello(String name, Filter filter) {
   print('Hello ${filter(name)}');
-  }
+}
 
-  void main(){
-    sayHello('irfan', (name) => name.toUpperCase());
-  }
+void main() {
+  sayHello('novia', (name) => name.toUpperCase());
+}

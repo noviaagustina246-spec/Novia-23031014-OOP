@@ -7,7 +7,7 @@ class Validation {
   static void validate(String username, String password) {
     if (password.isEmpty) {
       throw ValidationException("Password is blank");
-    } else if (username != 'irfan' || password != 'irfan') {
+    } else if (username != 'novia' || password != 'novia') {
       throw Exception('Login failed');
     }
     print("Login successful");
@@ -16,7 +16,7 @@ class Validation {
 
 void main() {
   try {
-    Validation.validate('irfan', 'salah');
+    Validation.validate('novia', 'salah');
   } on ValidationException catch (exception) {
     print('Error: ${exception.message}');
   } on Exception catch (exception) {

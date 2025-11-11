@@ -1,9 +1,9 @@
-void main(){
+void main() {
   try {
-    //Validation.validate('irfan', 'salah');
-  //} on ValidationException catch (exception){
+    //Validation.validate('novia', 'salah');
+    //} on ValidationException catch (exception){
     //print('Error : ${exception.message}');
-  } catch (exception){
+  } catch (exception) {
     print('Error : ${exception.toString()}');
   } finally {
     print('Program Selesai');

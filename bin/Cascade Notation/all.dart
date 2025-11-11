@@ -1,34 +1,33 @@
 //Kode Tanpa Cascade Notation
-class User{
+class User {
   String? username;
   String? name;
   String? email;
 }
 
 //void main(){
-  //var user = User();
-  //user.username = "ivenk";
-  //user.name = "Irfan Hadi";
-  //user.email = "hadiirfan115@gmail.com";
+//var user = User();
+//user.username = "novia";
+//user.name = "novia agustina";
+//user.email = "noviaagustina246@gmail.com";
 //}
 
 //Mnggunakan Cascade Notation
 //void main(){
-  //var user = User()
-  //..username = "ivenk"
-  //..name = "Irfan Hadi"
-  //..email = "hadiirfan115@gmail.com";
+//var user = User()
+//..username = "novia"
+//..name = "novia agustina"
+//..email = "noviaagustina246@gmail.com";
 //}
 
 //Kode Nullable Cascade Notation
-User? createUser(){
+User? createUser() {
   return null;
 }
 
-void main(){
+void main() {
   User? user = createUser()
-  ?..username = 'ivenk'
-  ..name = 'Irfan Hadi'
-  ..email = 'hadiirfan115@gmail.com';
-
+    ?..username = 'novia'
+    ..name = 'Novia Agustina'
+    ..email = 'noviaagustina246@gmail.com';
 }

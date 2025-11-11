@@ -2,6 +2,7 @@
 class Person {
   String? name;
 }
+
 extension GoodByeOnPerson on Person {
   void sayGoodBye(String paramName) {
     print('Good Bye $paramName, From $name');
@@ -11,6 +12,6 @@ extension GoodByeOnPerson on Person {
 // Menggunakan Extension Method
 void main() {
   var person = Person();
-  person.name = "Irfan";
-  person.sayGoodBye("Ivenk");
+  person.name = "Novia";
+  person.sayGoodBye("via");
 }

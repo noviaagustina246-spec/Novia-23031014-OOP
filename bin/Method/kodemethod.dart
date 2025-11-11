@@ -1,9 +1,9 @@
 class Person {
-  String name =  "irfan";
+  String name = "novia";
   String? address;
-  final String country = "Banjarmasin"; 
+  final String country = "Amuntai";
 
-  void sayHello(String paramName){
-  print("Hello $paramName, My Name is $name");
+  void sayHello(String paramName) {
+    print("Hello $paramName, My Name is $name");
   }
 }

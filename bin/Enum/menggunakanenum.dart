@@ -1,6 +1,7 @@
 import 'data/customer.dart';
-void main(){
-  var customer = Customer('irfan', CustomerLevel.vip);
+
+void main() {
+  var customer = Customer('novia', CustomerLevel.vip);
 
   print(customer.name);
   print(customer.level);

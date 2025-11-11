@@ -1,10 +1,10 @@
 class Person {
-    String name = "irfan";
-    String? address;
-    final String country = "Banjarmasin";
+  String name = "novia";
+  String? address;
+  final String country = "Amuntai";
 
-    Person(String name, String address){
-        this.name = name;
-        this.address = address;
-    }
+  Person(String name, String address) {
+    this.name = name;
+    this.address = address;
+  }
 }

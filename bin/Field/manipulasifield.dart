@@ -7,7 +7,7 @@ class Person {
 }
 
 void main() {
-  var person = Person("Irfan Hadi", "Banjarmasin");
+  var person = Person("Novia Agustina", "Amuntai");
 
   print(person.name);
   print(person.address);

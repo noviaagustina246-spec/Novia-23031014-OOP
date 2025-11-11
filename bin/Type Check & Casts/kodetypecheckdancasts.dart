@@ -22,9 +22,9 @@ void sayHello(Employee employee) {
 }
 
 void main() {
-  var emp = Employee('irfan');
-  var man = Manager('ivenk');
-  var vp = VicePresident('irfan');
+  var emp = Employee('novia');
+  var man = Manager('via');
+  var vp = VicePresident('novia');
 
   sayHello(emp);
   sayHello(man);
